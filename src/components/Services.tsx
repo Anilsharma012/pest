@@ -1,4 +1,4 @@
-import { Home, Building2, Hammer, Hotel, Sprout, Factory, Warehouse, ShoppingBag, TreePine } from "lucide-react";
+import { Home, Building2, Hammer, Hotel, Sprout, Factory, Warehouse, ShoppingBag } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const services = [
@@ -37,12 +37,6 @@ const services = [
     title: "Warehouse & Storage Pest Control",
     description: "Protect your inventory and goods from pest damage. Regular monitoring and treatment programs.",
     coverage: "Cold storage, distribution centers, godowns, logistics hubs",
-  },
-  {
-    icon: TreePine,
-    title: "Agricultural Pest Control",
-    description: "Eco-friendly pest management for farms and agricultural lands. Protect your crops and nurseries.",
-    coverage: "Farms, nurseries, greenhouses, plantation areas",
   },
   {
     icon: ShoppingBag,
