@@ -6,6 +6,7 @@ import { Stats } from "@/components/Stats";
 import { PestsWeHandle } from "@/components/PestsWeHandle";
 import { ServiceAreas } from "@/components/ServiceAreas";
 import { ContactForm } from "@/components/ContactForm";
+import { YouTubeSection } from "@/components/YouTubeSection";
 import { Footer } from "@/components/Footer";
 import { WhatsAppButton } from "@/components/WhatsAppButton";
 
@@ -21,6 +22,7 @@ const Index = () => {
         <PestsWeHandle />
         <ServiceAreas />
         <ContactForm />
+        <YouTubeSection />
       </main>
       <Footer />
       <WhatsAppButton />

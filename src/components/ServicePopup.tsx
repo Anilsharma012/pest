@@ -7,7 +7,7 @@ import {
   DialogTitle,
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
-import { Home, Building2, Hammer, Hotel, Sprout, Factory, TreePine, ShoppingBag, Warehouse } from "lucide-react";
+import { Home, Building2, Hammer, Hotel, Sprout, Factory, ShoppingBag, Warehouse } from "lucide-react";
 
 const allServices = [
   {
@@ -39,11 +39,6 @@ const allServices = [
     icon: Warehouse,
     title: "Warehouse Pest Management",
     description: "Storage facilities, godowns, distribution centers",
-  },
-  {
-    icon: TreePine,
-    title: "Agricultural Pest Control",
-    description: "Farms, nurseries, and agricultural lands",
   },
   {
     icon: ShoppingBag,
